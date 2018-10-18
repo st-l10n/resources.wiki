@@ -14,6 +14,8 @@ You can select your language and will be on resources page, e.g. for French: htt
 Resources are just sets of translation strings from same context, like _Tips_ or _Reagents_. 
 
 If you select any, you will see the Translation interface. Please refer to original [How To Translate](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/translate.html) guide.
+ 
+![Interface](images/translation-interface.png)
 
 ## Management
 
