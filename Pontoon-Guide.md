@@ -28,7 +28,9 @@ Ask **@Dragon#7316** or _Manager_ to promote you to _Translator_.
 ## Updates
 
 Each time someone approves translation, the new resource files are generated.
-They are automatically posted in unofficial Stationeers L10N Discord Server ([invite](https://discord.gg/brfEDJZ))
+They are automatically posted in unofficial Stationeers L10N Discord Server ([invite](https://discord.gg/brfEDJZ)).
+You can extract that archive to `rocketstation_Data/StreamingAssets` to try latest translation file.
+To revert, just check the integrity of files in Steam.
 
 ![Discord message](images/discord-resources.png)
 
