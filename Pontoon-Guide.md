@@ -29,3 +29,7 @@ Ask **@Dragon#7316** or _Manager_ to promote you to _Translator_.
 
 Each time someone approves translation, the new resource files are generated.
 They are automatically posted in unofficial Stationeers L10N Discord Server ([invite](https://discord.gg/brfEDJZ))
+![Discord message](images/discord-resources.png)
+
+When game resources updates (beta branch), new untranslated strings are automatically added to the system.
+![Update notification](images/translation-updates.png)
