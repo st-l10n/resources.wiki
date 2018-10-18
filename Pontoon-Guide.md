@@ -1,0 +1,27 @@
+# Introduction
+
+The general guide for Pontoon can be found in [Mozilla l10n Docs](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/).
+
+You can always ask **@Dragon#7316** in Stationeers slack for any help.
+
+## Initial setup
+
+Initially you should [login](https://st.gortc.io/accounts/discord/login/) via Discord. Pontoon will pick your **email** and it will be **publicly visible** and referenced in translation author list.
+
+The main project page is https://st.gortc.io/projects/stationeers/, where you can find all languages and their statuses.
+You can select your language and will be on resources page, e.g. for French: https://st.gortc.io/fr/stationeers/
+
+Resources are just sets of translation strings from same context, like _Tips_ or _Reagents_. 
+
+If you select any, you will see the Translation interface. Please refer to original [How To Translate](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/translate.html) guide.
+
+## Management
+
+Everybody can make translation suggestions. Each "Language Team" has multiple roles, the _Translators_ can submit and approve translations, and the Managers can change team permissions and edit other settings like team description.
+
+Ask **@Dragon#7316** or _Manager_ to promote you to _Translator_.
+
+## Updates
+
+Each time someone approves translation, the new resource files are generated.
+They are automatically posted in unofficial Stationeers L10N Discord Server ([invite](https://discord.gg/brfEDJZ))
