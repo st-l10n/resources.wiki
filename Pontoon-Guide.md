@@ -32,4 +32,5 @@ They are automatically posted in unofficial Stationeers L10N Discord Server ([in
 ![Discord message](images/discord-resources.png)
 
 When game resources updates (beta branch), new untranslated strings are automatically added to the system.
+
 ![Update notification](images/translation-updates.png)
