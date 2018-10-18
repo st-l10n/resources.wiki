@@ -8,6 +8,8 @@ You can always ask **@Dragon#7316** in Stationeers slack for any help.
 
 Initially you should [login](https://st.gortc.io/accounts/discord/login/) via Discord. Pontoon will pick your **email** and it will be **publicly visible** and referenced in translation author list.
 
+![Interface](images/project-home.png)
+
 The main project page is https://st.gortc.io/projects/stationeers/, where you can find all languages and their statuses.
 You can select your language and will be on resources page, e.g. for French: https://st.gortc.io/fr/stationeers/
 
