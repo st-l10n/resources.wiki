@@ -2,7 +2,7 @@
 
 The general guide for Pontoon can be found in [Mozilla l10n Docs](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/).
 
-You can always ask **@Dragon#7316** in Stationeers slack for any help.
+You can always ask **@Dragon#7316** in Stationeers discord server for any help.
 
 ## Initial setup
 
