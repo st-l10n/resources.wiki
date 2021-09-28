@@ -1,1 +1,1 @@
-Welcome to the resources wiki!
+Sorry, Unofficial Localization tools for Stationeers are not maintained any more :(
